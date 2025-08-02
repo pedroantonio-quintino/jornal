@@ -1,0 +1,600 @@
+/* Variáveis de Cores e Estilos Globais */
+:root {
+    --primary-color: #83c6de; /* Preto Aveludado - Mais profundo, quase sem reflexo */
+    --accent-color: #30c4ff; /* Dourado Verdadeiro / Ouro Polido - Ouro puro, brilhante e luxuoso */
+    --secondary-accent-color: #000000; /* Roxo - para nomes de jornalistas */
+    --text-color-light: #ecf0f1; /* Cinza claro - para texto em fundo escuro */
+    --text-color-dark: #34495e; /* Azul acinzentado - para textos secundários */
+    --background-light: #f5f7fa; /* Fundo geral claro */
+    --card-background: #ffffff; /* Fundo dos cards */
+    --border-color: #dfe4ea; /* Cor da borda suave */
+
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Roboto', sans-serif;
+
+    --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --shadow-medium: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.6;
+    color: var(--text-color-dark);
+    background-color: var(--background-light);
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    color: var(--primary-color);
+    margin-bottom: 0.8em;
+    line-height: 1.2;
+}
+
+a {
+    text-decoration: none;
+    color: var(--accent-color);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--primary-color);
+}
+
+/* Header */
+header {
+    background-color: var(--primary-color);
+    color: var(--text-color-light);
+    padding: 1.5rem 0;
+    box-shadow: var(--shadow-light);
+}
+
+.header-top {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-container img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 3px solid var(--accent-color);
+    object-fit: cover;
+}
+
+header h1 {
+    color: var(--text-color-light);
+    font-size: 2.2em;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.header-info {
+    font-size: 0.85em;
+    color: var(--text-color-light);
+    text-align: right;
+}
+
+.header-info .data,
+.header-info .edicao {
+    display: block;
+    margin-top: 5px;
+}
+
+/* Main Navigation */
+.main-nav {
+    background-color: var(--accent-color); /* Menu com cor de destaque */
+    padding: 0.8rem 0;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+.main-nav ul li {
+    position: relative;
+    margin: 0 15px;
+}
+
+/* Ajuste AQUI para aumentar a área clicável do link */
+.main-nav ul li a {
+    color: #fff;
+    padding: 10px 15px; /* Já estava bom, mas garanto que está aqui */
+    display: block; /* ESSENCIAL: Faz o link ocupar toda a largura disponível */
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border-radius: 4px;
+}
+
+.main-nav ul li a:hover {
+    background-color: var(--primary-color);
+}
+
+/* Dropdown Menu */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: var(--primary-color);
+    min-width: 180px;
+    box-shadow: var(--shadow-medium);
+    z-index: 10;
+    left: 50%;
+    transform: translateX(-50%);
+    border-top: 3px solid var(--accent-color);
+    border-radius: 0 0 8px 8px;
+    overflow: hidden;
+}
+
+.dropdown-content a {
+    color: var(--text-color-light);
+    padding: 12px 18px;
+    text-align: left;
+    text-transform: none;
+    font-weight: 400;
+    /* Certifique-se que os itens do dropdown também são blocos e fáceis de clicar */
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: var(--accent-color);
+}
+
+/* MOSTRA o dropdown-content quando o mouse passa por cima do .dropdown (comportamento de desktop) */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* NOVO: MOSTRA o dropdown-content quando a classe 'show-dropdown' é adicionada (pelo JavaScript, para cliques/toques) */
+.dropdown-content.show-dropdown {
+    display: block;
+}
+
+
+/* Main Content Area */
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Featured News Carousel */
+.featured-news-carousel {
+    position: relative;
+    width: 100%;
+    height: 500px; /* Altura fixa para o carrossel */
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: var(--shadow-medium);
+    margin-bottom: 40px;
+    background-color: var(--primary-color); /* Fundo caso a imagem não carregue */
+}
+
+.carousel-container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s ease-in-out; /* Transição suave para o slide */
+}
+
+.carousel-item {
+    min-width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    align-items: flex-end; /* Conteúdo na parte inferior */
+    background-size: cover;
+    background-position: center;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Garante que a imagem cubra o item */
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    opacity: 0.8; /* Leve opacidade para o overlay se destacar */
+}
+
+.carousel-item .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0)); /* Gradiente escuro no fundo */
+    color: #fff;
+    padding: 30px 40px;
+    z-index: 2;
+}
+
+.carousel-item .jornalista {
+    font-size: 0.9em;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 10px;
+}
+
+.carousel-item a {
+    color: #fff;
+}
+
+.carousel-item h2 {
+    color: #fff;
+    font-size: 2.8em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* Sombra no texto */
+}
+
+.carousel-item p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.1em;
+    max-width: 80%; /* Limita a largura do parágrafo */
+}
+
+.carousel-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    border: none;
+    padding: 15px 20px;
+    cursor: pointer;
+    font-size: 1.5em;
+    z-index: 3;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.carousel-button:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.carousel-button.prev {
+    left: 20px;
+}
+
+.carousel-button.next {
+    right: 20px;
+}
+
+.carousel-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 3;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.dot.active {
+    background-color: var(--accent-color);
+}
+
+
+/* Latest News Grid - Notícias em Grid */
+.latest-news-grid {
+    margin-top: 40px;
+}
+
+.latest-news-grid h2 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    position: relative;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.latest-news-grid h2::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: var(--accent-color);
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.news-card {
+    background-color: var(--card-background);
+    border-radius: 10px;
+    overflow: hidden; /* Garante que a imagem não saia dos cantos arredondados */
+    box-shadow: var(--shadow-light);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+}
+
+.news-card a {
+    display: flex; /* Para organizar imagem e conteúdo em coluna */
+    flex-direction: column;
+    height: 100%; /* Garante que o link ocupe todo o card */
+    color: var(--primary-color); /* Cor padrão para links dentro do card */
+}
+
+.news-card img {
+    width: 100%;
+    height: 200px; /* Altura fixa para as imagens dos cards */
+    object-fit: cover;
+}
+
+.news-card .card-content {
+    padding: 20px;
+    flex-grow: 1; /* Permite que o conteúdo ocupe o espaço restante */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.news-card h4 {
+    font-size: 1.3em;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.news-card .summary {
+    font-size: 0.9em;
+    color: var(--text-color-dark);
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.news-card .journalist {
+    font-size: 0.8em;
+    color: var(--secondary-accent-color);
+    font-weight: 600;
+    text-align: right;
+    font-style: italic;
+    margin-top: auto; /* Empurra para o fundo do card */
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: var(--text-color-light);
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 50px;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.footer-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-nav ul li {
+    margin: 0 15px;
+}
+
+.footer-nav ul li a {
+    color: var(--text-color-light);
+    font-size: 0.9em;
+    transition: color 0.3s ease;
+}
+
+.footer-nav ul li a:hover {
+    color: var(--accent-color);
+}
+
+.copyright {
+    font-size: 0.8em;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Responsividade */
+@media (max-width: 1024px) {
+    header h1 {
+        font-size: 2em;
+    }
+    .main-nav ul {
+        justify-content: flex-start; /* Alinha à esquerda para caber mais itens */
+        overflow-x: auto; /* Permite rolagem horizontal se necessário */
+    }
+    .main-nav ul li {
+        flex-shrink: 0; /* Evita que os itens diminuam */
+    }
+    .carousel-item h2 {
+        font-size: 2.2em;
+    }
+    .carousel-item p {
+        font-size: 1em;
+    }
+    .grid-container {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .header-top {
+        flex-direction: column;
+        text-align: center;
+    }
+    .logo-container {
+        margin-bottom: 15px;
+    }
+    .header-info {
+        text-align: center;
+    }
+    .main-nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    .main-nav ul li {
+        margin: 5px 0;
+    }
+    .featured-news-carousel {
+        height: 350px;
+    }
+    .carousel-item .overlay {
+        padding: 20px 25px;
+    }
+    .carousel-item h2 {
+        font-size: 1.8em;
+    }
+    .carousel-item p {
+        font-size: 0.9em;
+        max-width: 95%;
+    }
+    .carousel-button {
+        padding: 10px 15px;
+        font-size: 1.2em;
+    }
+    .carousel-button.prev {
+        left: 10px;
+    }
+    .carousel-button.next {
+        right: 10px;
+    }
+    .latest-news-grid h2 {
+        font-size: 2em;
+    }
+    .grid-container {
+        grid-template-columns: 1fr; /* Uma coluna em telas menores */
+    }
+    .news-card img {
+        height: 180px;
+    }
+    .news-card h4 {
+        font-size: 1.2em;
+    }
+}
+
+/* NOVO BLOCO: SUBSTITUA APENAS ESTE TRECHO PELO CÓDIGO ABAIXO */
+@media (max-width: 480px) {
+    .logo-container img {
+        width: 60px;
+        height: 60px;
+    }
+    header h1 {
+        font-size: 1.6em;
+    }
+    .header-info {
+        font-size: 0.75em;
+    }
+
+    /* ALTURA DO CARROSSEL EM TELAS MUITO PEQUENAS */
+    .featured-news-carousel {
+        height: 250px; /* Ajuste para uma altura um pouco menor para economizar espaço */
+    }
+
+    /* OVERLAY DO CARROSSEL (TEXTO) */
+    .carousel-item .overlay {
+        padding: 10px 15px; /* Reduzindo o padding para caber mais na tela */
+    }
+    .carousel-item .jornalista {
+        font-size: 0.7em; /* Nome do jornalista menor */
+        margin-bottom: 5px;
+    }
+    .carousel-item h2 {
+        font-size: 1.2em; /* Título menor para se ajustar melhor */
+        margin-bottom: 5px; /* Menos margem inferior */
+    }
+    .carousel-item p {
+        font-size: 0.75em; /* Texto do parágrafo menor */
+        max-width: 100%; /* Ocupa toda a largura disponível */
+    }
+
+
+    /* ESTILO PARA OS BOTÕES DE NAVEGAÇÃO DO CARROSSEL (SETAS) */
+    .carousel-button {
+        /* REMOVIDO: display: none; */ /* ESSENCIAL: Isso fará as setas aparecerem! */
+        display: flex; /* Usamos flexbox para centralizar o conteúdo da seta (o &#10094;/&#10095;) */
+        align-items: center;
+        justify-content: center;
+        width: 40px; /* Tamanho fixo para o botão */
+        height: 40px; /* Tamanho fixo para o botão */
+        padding: 0; /* Remove padding, pois definimos width/height */
+        font-size: 1.2em; /* Tamanho da seta (ícone) */
+        border-radius: 50%; /* Torna o botão totalmente redondo */
+        background-color: rgba(0, 0, 0, 0.6); /* Cor de fundo um pouco mais escura para melhor visibilidade */
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); /* Adiciona uma pequena sombra para destacar */
+        transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .carousel-button:active {
+        background-color: rgba(0, 0, 0, 0.8); /* Feedback visual ao tocar */
+        transform: translateY(-50%) scale(0.95); /* Pequeno encolhimento ao tocar */
+    }
+
+    .carousel-button.prev {
+        left: 8px; /* Mais próximo das bordas para celulares */
+    }
+
+    .carousel-button.next {
+        right: 8px; /* Mais próximo das bordas para celulares */
+    }
+
+    /* PONTOS DO CARROSSEL (INDICADORES) */
+    .carousel-dots {
+        bottom: 10px; /* Pontos mais próximos da borda inferior */
+        gap: 8px; /* Espaçamento entre os pontos */
+    }
+    .dot {
+        width: 10px; /* Pontos um pouco menores */
+        height: 10px; /* Pontos um pouco menores */
+    }
+
+    /* OUTROS ESTILOS JÁ EXISTENTES PARA 480px, mantidos */
+    .latest-news-grid h2 {
+        font-size: 1.8em;
+    }
+    .news-card {
+        padding: 15px;
+    }
+}

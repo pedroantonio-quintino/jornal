@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relate um Erro</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css relateerro/erro.css"> 
+</head>
+<body>
+    <header>
+        <div class="left-section">
+            <div class="logo-container">
+                <a href="../index.html"> 
+                    <img src="Media/generated-image-ffeffbac-77db-4b02-ad33-361dc5e7d351.png" alt="Logo do Jornal">
+                    <h1>Jornal do 2º Ano de CH</h1>
+                </a>
+            </div>
+        </div>
+        <nav class="simplified-nav">
+            <a href="../index.html">Voltar ao Início</a> 
+        </nav>
+    </header>
+
+    <main>
+        <section class="report-error-container">
+            <h1>Relate um Erro</h1>
+            <p>Por favor, utilize o formulário abaixo para nos informar sobre qualquer erro, link quebrado ou conteúdo incorreto que você encontrou em nosso site. Sua ajuda é muito importante para nós!</p>
+            
+            <form action="https://formspree.io/f/mblkdgob" method="post">
+                <label for="name">Seu Nome (Opcional):</label>
+                <input type="text" id="name" name="name" placeholder="Digite seu nome">
+
+                <label for="email">Seu E-mail (Opcional):</label>
+                <input type="email" id="email" name="_replyto" placeholder="Digite seu e-mail para contato (se desejar)">
+
+                <label for="errorDescription">Descrição do Erro (Obrigatório):</label>
+                <textarea id="errorDescription" name="mensagem" rows="8" placeholder="Descreva o erro detalhadamente aqui..." ></textarea>
+
+                <button type="submit">Enviar Relato</button>
+                <p id="successMessage" class="success-message"></p>
+                <p id="errorMessage" class="error-message"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <nav class="footer-nav">
+            <ul>
+                  
+                <li><a href="https://www.instagram.com/grupo.apolo.dancas.gregas/" target="_blank">Instagram</a></li>
+            </ul>
+        </nav>
+        <p class="copyright">&copy; 2025 Jornal do 2º Ano de CH. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js erro/erro.js" defer></script> 
+    </body>
+</html>

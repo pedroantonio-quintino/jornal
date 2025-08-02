@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jornal do 2º Ano de CH - Notícias de Hoje</title>
+    
+    <link rel="stylesheet" href="Jornal 2ch/css index/index.css"> 
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="logo-container">
+                <img src="Jornal 2ch/Media/generated-image-ffeffbac-77db-4b02-ad33-361dc5e7d351.png" alt="Logo do Jornal">
+                <h1>Jornal do 2º Ano de CH</h1>
+            </div>
+            <div class="header-info">
+                <span class="data">02 de Agosto 2025 </span>
+                <span class="edicao">Etec Sebrae </span>
+            </div>
+            </div>
+        <nav class="main-nav">
+            <ul>
+                <li class="dropdown">
+                    <a href="#" onclick="toggleDropdown(event);" ontouchstart="toggleDropdown(event);">
+                        Atualidades
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="Jornal 2ch/ia.html">Tecnologia: Inteligência Artificial (IA)</a>
+                        <a href="Jornal 2ch/inss.html">INSS</a>
+                        <a href="Jornal 2ch/CONNECTICUT.html">Relações Internacionais</a>
+                        <a href="Jornal 2ch/bioma.html">Bioma</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#" onclick="toggleDropdown(event);" ontouchstart="toggleDropdown(event);">
+                        Política
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="Jornal 2ch/crise.html">Geopolítica: EUA | CHINA</a>
+                        <a href="Jornal 2ch/trump.html">EUA VS HARVARD</a>
+                        <a href="Jornal 2ch/gaza.html">Gaza</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#" onclick="toggleDropdown(event);" ontouchstart="toggleDropdown(event);">
+                        Economia
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="Jornal 2ch/comercio.html">Comércio Varejista</a>
+                        <a href="Jornal 2ch/gripe.html"> Gripe Aviária no Brasil</a>
+                        <a href="Jornal 2ch/turismo.html">Turismo econômico pelo Brasil</a>
+                        <a href="Jornal 2ch/dolar.html">Dólar</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#" onclick="toggleDropdown(event);" ontouchstart="toggleDropdown(event);">
+                        Esportes
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="Jornal 2ch/luta.html">Luta</a>
+                        <a href="Jornal 2ch/bet.html">O Impacto das casas de apostas</a>
+                        <a href="Jornal 2ch/feminino.html">As Novas Rayssas</a>
+                        <a href="Jornal 2ch/flav.html">Flávia Saraiva e Averie Mitchell</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#" onclick="toggleDropdown(event);" ontouchstart="toggleDropdown(event);">
+                        Arte e Cultura
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="Jornal 2ch/musica.html">Música</a>
+                        <a href="Jornal 2ch/versace.html">A Nova Era da Versace</a>
+                        <a href="Jornal 2ch/bia.html">Filme Brasileiro</a>
+                        <a href="Jornal 2ch/literatura.html">Literatura</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="Jornal 2ch/sobrenos.html">Sobre Nós</a>
+                    <div class="dropdown-content">
+                    </div>
+                </li> 
+                
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="featured-news-carousel">
+            <div class="carousel-container">
+                <div class="carousel-item active">
+                    <img src="Jornal 2ch/Media/IA-conversando-com-um-humano-1.png" alt="Inteligência Artificial"> <div class="overlay">
+                        <p class="jornalista">Jornalista - Pedro Antonio</p>
+                        <a href="Jornal 2ch/ia.html">
+                            <h2>A Mente Humana na Era da IA: amor virtual, empregos e o risco de "aniquilação global"</h2>
+                            <p>O avanço da inteligência artificial causa impactos profundos nas relações humanas, no mercado de trabalho e levanta debates éticos urgentes sobre o futuro.</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://einvestidor.estadao.com.br/wp-content/uploads/2025/05/dolar-2_260520255542-710x473.webp" alt="Dólar em Declínio"> <div class="overlay">
+                        <p class="jornalista">Jornalista - Thaina Rodrigues</p>
+                        <a href="Jornal 2ch/dolar.html">
+                            <h2>O Dólar em Declínio? O Que o Futuro Reserva para a Moeda Mais Poderosa do Mundo</h2>
+                            <p>A crise nos Estados Unidos e o avanço de potências como o BRICS levantam questões sobre a desvalorização do dólar e seus impactos globais.</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://fpabramo.org.br/cooperacao-internacional/wp-content/uploads/2025/01/ISRAELI_AIRSTRIKES_CONTINUE_ON_THE_FIFTH_DAY_IN_GAZA-1697024035.webp" alt="Conflito em Gaza"> <div class="overlay">
+                        <p class="jornalista">Jornalista - Sophia Augusta</p>
+                        <a href="Jornal 2ch/gaza.html">
+                            <h2>Guerra em Gaza: Conflito, Crise Humanitária e o Posicionamento de Lula</h2>
+                            <p>A Faixa de Gaza é palco de um conflito devastador, com crescentes preocupações humanitárias e debates internacionais acalorados.</p>
+                        </a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+    <img src="https://blog.etiquetaunica.com.br/wp-content/uploads/2024/04/por-que-a-versace-saiu-do-brasil-entenda-os-motivos-da-grife-encerrar-as-operacoes-no-pais-030424.jpg" alt="Logo da Versace com um toque moderno ou desfile">
+    <div class="overlay">
+        <p class="jornalista">Jornalista - Catarina Vasconcelos</p>
+        <a href="Jornal 2ch/versace.html">
+            <h2>A Nova Era da Versace, o que há de novo?</h2>
+            <p>A marca Versace, mundialmente conhecida por sua extravagância, inicia uma nova era marcada pela aquisição do Grupo Prada e um novo diretor criativo, Dario Vitale.</p>
+        </a>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="https://sebrae.com.br/Sebrae/Portal%20Sebrae/Artigos/Imagens/imagem_Turismo_A-importancia-dos-atrativos-turisticos-do-Brasil_shutterstock_280109546.jpg" alt="Cenário de viagem econômica pelo Brasil, com pontos turísticos diversos.">
+    <div class="overlay">
+        <p class="jornalista">Jornalista - Kethlen Ferreira e Maria Fernanda Lira</p>
+        <a href="Jornal 2ch/turismo.html">
+            <h2>Turismo econômico pelo Brasil – Roteiros que valorizam a cultura local</h2>
+            <p>O turismo econômico está crescendo no Brasil, oferecendo opções acessíveis para quem quer viajar, conhecer lugares incríveis e ainda ajudar comunidades locais através de roteiros que valorizam a cultura.</p>
+        </a>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="https://static.ndmais.com.br/2025/05/trump-vs-harvard-entenda-o-conflito-entre-o-presidente-dos-eua-e-a-universidadedeelite-banco-de-imagens-wikimedia-commons-1300x731.jpg" alt="Fachada da Universidade de Harvard com a bandeira dos EUA.">
+    <div class="overlay">
+        <p class="jornalista">Jornalista - Ana Beatriz Baptista</p>
+        <a href="Jornal 2ch/trump.html">
+            <h2>EUA VS HARVARD: As consequências da disputa entre o Governo Trump e a Universidade de Harvard</h2>
+            <p>O Governo Trump tentou banir estudantes estrangeiros da Universidade de Harvard, gerando alvoroço e incerteza, mas a decisão foi barrada em uma vitória para a instituição.</p>
+        </a>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="https://maluvisita.com/wp-content/uploads/2025/05/novo-projeto-2025-04-25t123045089.jpg" alt="Público em show da Virada Cultural em São Paulo">
+    <div class="overlay">
+        <p class="jornalista">Jornalistas - Douglas Ramos e Bernardo Garcia</p>
+        <a href="Jornal 2ch/musica.html">
+            <h2>Virada Cultural 2025 celebra 20 anos com shows de grandes nomes da música brasileira e desafios de organização</h2>
+            <p>A Virada Cultural 2025 celebra duas décadas com uma edição histórica em São Paulo, prometendo shows grandiosos e movimentando milhões na economia paulista, mas enfrentando desafios de logística, como visto na apresentação do Sepultura.</p>
+        </a>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="https://media.portalnipponja.com.br/uploads/2023/10/19153449/Apresentacao-dos-recem-graduados-Matias-sensei-de-Argentina-e-Mestre-Ishibashi-com-o-sensei-Flavio-Vicente.jpeg" alt="Sensei Flávio Vicente de Souza demonstrando karatê ou em postura de luta.">
+    <div class="overlay">
+        <p class="jornalista">Jornalista - Miguel Pena</p>
+        <a href="Jornal 2ch/luta.html">
+            <h2>Karatê: Mais que Luta, um Estilo de Vida de Foco e Disciplina, Segundo o Sensei Flávio Vicente de Souza</h2>
+            <p>"O Karatê era como uma família, e fazia bem para mim, e fazia eu ter foco, disciplina e determinação", diz o sensei Flávio ao contar sua motivação e o que o faz treinar todos os dias.</p>
+        </a>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="https://www.estadao.com.br/resizer/v2/5SD5Z4WEBREZBFTDWMRPJX2I6M.jpg?auth=90b1cd42dd30d4308fbd28f82f6835edf462d0e2c62c16aa018dddb1ee2a1dcd" alt="Pessoas participando de um evento de poesia no centro de São Paulo.">
+    <div class="overlay">
+        <p class="jornalista">Jornalista - Sabrina Santos</p>
+        <a href="Jornal 2ch/literatura.html">
+            <h2>Festival Poesia no Centro: São Paulo Celebra a Força da Palavra com Sucesso e Participação Massiva</h2>
+            <p>A primeira edição do Festival Poesia no Centro reuniu mais de 90 nomes da poesia brasileira e internacional em São Paulo, atraindo cerca de 2.800 pessoas e já projeta uma segunda edição, consolidando-se como um marco cultural.</p>
+        </a>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="https://static.poder360.com.br/2025/07/INSS-848x477.gif" alt="Pessoas enfrentando filas e burocracia no INSS.">
+    <div class="overlay">
+        <p class="jornalista">Jornalista - Ana Clara Estrela</p>
+        <a href="Jornal 2ch/inss.html">
+            <h2>INSS: Desinformação, Corrupção e Má Gestão Transformam Instituição em Vilão para Milhões de Brasileiros</h2>
+            <p>"A instituição que deveria nos proteger, torna-se nosso maior inimigo." A desinformação, corrupção e má gestão no INSS afetam diretamente trabalhadores e idosos, que se tornam vítimas de fraudes e burocracia, enquanto recursos públicos são mal utilizados.</p>
+        </a>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="https://p2.trrsf.com/image/fget/cf/774/0/images.terra.com/2025/05/16/581066353-43d0ea20-3276-11f0-bde1-b36cab78830c.jpg" alt="Aves em uma granja com sinal de alerta para gripe aviária.">
+    <div class="overlay">
+        <p class="jornalista">Jornalista - Julia Salustiano</p>
+        <a href="Jornal 2ch/gripe.html">
+            <h2>Surto de Gripe Aviária no Brasil Acende Alerta e Impacta Economia Bilionária</h2>
+            <p>O Brasil, um dos maiores exportadores de aves do mundo, enfrenta um surto de gripe aviária que já resultou no fechamento de fronteiras por mais de 20 países. Com a indústria projetando perdas bilionárias, o país corre contra o tempo para conter a doença e evitar um colapso no setor.</p>
+        </a>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="https://www.cob.org.br/_next/image?url=https%3A%2F%2Fadmin.cob.org.br%2Fuploads%2F5824_c1a3e18114.webp&w=1920&q=75" alt="Montagem de Flávia Saraiva em ação e Averie Mitchell com sua prótese.">
+    <div class="overlay">
+        <p class="jornalista">Jornalistas - Luis Quintino, Leonardo Noventa e Ana Júlia Theodoro</p>
+        <a href="Jornal 2ch/flav.html">
+            <h2>Força e Superação na Ginástica: As Inspiradoras Jornadas de Flávia Saraiva e Averie Mitchell</h2>
+            <p>Duas histórias de resiliência e paixão pelo esporte se encontram: a superação da ginasta brasileira Flávia Saraiva, que representa a volta por cima no cenário olímpico, e a inspiradora trajetória de Averie Mitchell, que, mesmo com um tornozelo prostético, quebra barreiras e busca o sonho olímpico.</p>
+        </a>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="https://rollingstone.com.br/media/uploads/rayssa-leal-reproducao-instagram.jpg" alt="Jovens skatistas femininas em ação na pista, inspiradas por Rayssa Leal.">
+    <div class="overlay">
+        <p class="jornalista">Jornalistas - Ana Beatriz Santos S. e Alanna Elysa M.</p>
+        <a href="Jornal 2ch/feminino.html">
+            <h2>As Novas Rayssas: A Revolução Feminina Sobre Rodas no Skate Olímpico</h2>
+            <p>Inspiradas por Rayssa Leal, a "fadinha do skate", jovens skatistas como Virginia Fortes Águas, Maitê Demantova e Isadora Pacheco estão transformando o cenário do esporte. Elas desafiam o preconceito e a marginalização, provando que dedicação e esforço não têm idade, e que o lugar da mulher é também na pista.</p>
+        </a>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/02/2025-02-04T201002Z_1_LYNXMPEL130TB_RTROPTP_4_CHINA-USA-TRUMP-XI.jpg">
+    <div class="overlay">
+        <p class="jornalista">Jornalista - Victor Mattos</p>
+        <a href="Jornal 2ch/crise.html">
+            <h2>EUA e China: A Escalada de uma Rivalidade Histórica Global</h2>
+            <p>Desde o pós-Segunda Guerra Mundial, a relação entre Estados Unidos e China é marcada por tensões crescentes. Do não reconhecimento da China comunista ao apoio a Taiwan, e das disputas por direitos humanos ao temor americano de perder a hegemonia econômica, entenda como essa rivalidade geopolítica molda e impacta o cenário global.</p>
+        </a>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="https://aventurasnahistoria.com.br/media/_versions/2025/03/ah-padrao-2025-03-13t141353042_widelg.jpg" alt="Foto de uma casa sendo investigada ou uma imagem simbólica de aprisionamento.">
+    <div class="overlay">
+        <p class="jornalista">Jornalistas - Gabriela Lourenço e Ana Clara Silva</p>
+        <a href="Jornal 2ch/CONNECTICUT.html">
+            <h2>Cativeiro de Horrores em Connecticut: Mulher É Presa Por Manter Enteado Em Cárcere Por Duas Décadas</h2>
+            <p>Um caso chocante de abuso e cárcere privado vem à tona em Waterbury, Connecticut, com a prisão de Kimberly Sullivan. Acusada de manter o enteado confinado por mais de 20 anos, a mulher foi detida após um incêndio na residência revelar a condição debilitada da vítima. A história expõe a brutalidade da negligência e os desafios do sistema judicial diante de crimes de longa duração.</p>
+        </a>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="https://otempo.scene7.com/is/image/sempreeditora/autotempo-seguro%20carro%20eletrico%20brasil-valor%20seguro%20carro%20hibrido-valor%20seguro%20eletricos-1735325820?qlt=90&ts=1735325906203&dpr=off" alt="Carros da BYD e Toyota, simbolizando a competição de vendas no Brasil.">
+    <div class="overlay">
+        <p class="jornalista">Jornalistas - Pedro Arguejes e João Teixeira</p>
+        <a href="Jornal 2ch/comercio.html">
+            <h2>BYD Ultrapassa Toyota e Se Consolida Entre as Marcas Mais Vendidas no Varejo Brasileiro</h2>
+            <p>A montadora chinesa BYD alcançou um marco histórico em maio de 2025, superando a Toyota e conquistando o quarto lugar em vendas no varejo brasileiro de automóveis e veículos leves. Com 8,86% de participação, a BYD se destaca no segmento de elétricos e híbridos, liderando em cinco capitais e mostrando a crescente força dos veículos eletrificados no país.</p>
+        </a>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="https://s2-g1.glbimg.com/uxcJDxGpwAjMViiIcb4aGDgbyrw=/0x0:640x360/600x0/smart/filters:gifv():strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/6/J/SnA8OySJq7Crt3iBeX9g/lixo-mar.jpg" alt="Ilha de lixo plástico flutuando no oceano, com vida marinha afetada ou microrganismos.">
+    <div class="overlay">
+        <p class="jornalista">Jornalista - Isabelli Camacho</p>
+        <a href="Jornal 2ch/bioma.html">
+            <h2>Plastisfera: O Novo Bioma de Plásticos no Oceano e o Risco aos Ecossistemas Marinhos</h2>
+            <p>O descarte inadequado de plásticos está criando um "novo bioma" nos oceanos, a **"Plastisfera"**, que abriga microrganismos potencialmente patogênicos. No entanto, pesquisas recentes também revelam a existência de fungos e bactérias capazes de decompor o plástico. A matéria destaca a urgência de novas leis e iniciativas como a Educação Oceânica no Brasil para combater esse desastre ambiental e proteger a saúde do planeta.</p>
+        </a>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="https://clickpetroleoegas.com.br/wp-content/uploads/2025/03/ainda-estou-aqui-filme-oscar-paiva-ditadura-militar.png" alt="Cena do filme 'Ainda Estou Aqui' ou imagem que remeta à ditadura militar e resistência.">
+    <div class="overlay">
+        <p class="jornalista">Jornalistas - Ana Beatriz Santos S. e Alanna Elysa M.</p>
+        <a href="Jornal 2ch/bia.html">
+            <h2>"Ainda Estou Aqui": Filme Brasileiro Emociona ao Retratar Resistência Durante a Ditadura Militar</h2>
+            <p>Inspirado na pungente história real de Rubens e Eunice Paiva, o filme 'Ainda Estou Aqui', de Walter Salles, emerge como um grito por memória e justiça. A obra cinematográfica mergulha nos horrores da ditadura militar, revelando a perseguição e o desaparecimento de Rubens Paiva, e a incansável luta de Eunice por respostas e direitos humanos. Um lembrete crucial da importância de jamais esquecer um passado que não pode se repetir.</p>
+        </a>
+    </div>
+</div>
+
+
+                </div>
+            <button class="carousel-button prev">&#10094;</button>
+            <button class="carousel-button next">&#10095;</button>
+            <div class="carousel-dots"></div>
+        </section>
+
+        <section class="latest-news-grid">
+            <h2>Acompanhe as Últimas Notícias</h2>
+            <div class="grid-container">
+
+                <div class="news-card">
+                    <a href="Jornal 2ch/bioma.html">
+                        <img src="https://www.aguasustentavel.org.br/images/blog/1_6.png" alt="Plastisfera"> <div class="card-content">
+                            <h4>Plastisfera: O Novo Bioma Oceânico e o Desafio da Humanidade</h4>
+                            <p class="summary">A poluição plástica cria a 'Plastisfera', um novo ecossistema marinho que desafia a humanidade a buscar soluções ambientais.</p>
+                            <p class="journalist">Jornalista - Isabelli Camacho</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="news-card">
+                    <a href="Jornal 2ch/literatura.html">
+                        <img src="https://www.publishnews.com.br/estaticos/uploads/2025/04/XlV85Y44HNl6YUj04GurcOAd6kgIJXqjcV92ybt21k6B0ZOc4Khrvwu76C8mQgs2Ii7qprRXuu4Os2K9.jpg" alt="Festival Poesia"> <div class="card-content">
+                            <h4>Festival Poesia no Centro: São Paulo Celebra a Força da Palavra com Sucesso</h4>
+                            <p class="summary">A primeira edição do Festival Poesia no Centro reuniu poetas renomados e atraiu milhares, consolidando-se como marco cultural.</p>
+                            <p class="journalist">Jornalista - Sabrina Santos</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="news-card">
+                    <a href="Jornal 2ch/flav.html">
+                        <img src="https://cdn.forumcomm.com/dims4/default/74573d1/2147483647/strip/true/crop/1920x1280+0+0/resize/1599x1066!/quality/90/?url=https%3A%2F%2Fforum-communications-production-web.s3.us-west-2.amazonaws.com%2Fbrightspot%2F6f%2Fc0%2F878aad224bbea4959c2713d50ac2%2Fimg-7468.JPG" alt="Flávia Saraiva e Averie Mitchell"> <div class="card-content">
+                            <h4>Força e superação na ginástica: as jornadas de Flávia Saraiva e Averie Mitchell</h4>
+                            <p class="summary">Histórias de resiliência e paixão pelo esporte de Flávia Saraiva e Averie Mitchell inspiram superação e sonhos olímpicos.</p>
+                            <p class="journalist">Jornalista - Luis Quintino, Leonardo Noventa e Ana Júlia Theodoro</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="news-card">
+                    <a href="Jornal 2ch/comercio.html">
+                        <img src="https://img.odcdn.com.br/wp-content/uploads/2024/08/DOLPHIN-MINI-051-1024x683.jpg" alt="Comércio Varejista"> <div class="card-content">
+                            <h4>BYD ultrapassa Toyota e se consolida entre as marcas mais vendidas no Brasil</h4>
+                            <p class="summary">Com 8,86% de participação no varejo em maio de 2025, montadora chinesa lidera vendas em cinco capitais e domina o segmento de elétricos no país</p>
+                            <p class="journalist">Jornalista - Pedro Arguejes e João Teixeira</p>
+                        </div>
+                    </a>
+                </div>
+                    <div class="news-card">
+                <a href="Jornal 2ch/bet.html">
+                    <img src="https://midias.jb.com.br/_midias/jpg/2025/03/21/a_expansao_da_bet_nacional_no_brasil_impulsiona_o_mercado_de_apostas_esportivas_trazendo_crescimento_economico_mas_tambem_desafios_e_riscos_regulatorios-1021282.jpg" alt="Casas de Apostas"> <div class="card-content">
+                            <h4>O Impacto que as casas de apostas esportiva causam na sociedade brasileira</h4>
+                            <p class="summary">As apostas esportivas no Brasil movimentam bilhões, geram empregos e patrocinam o esporte. Contudo, causam sérias preocupações sociais como vício em jogos, endividamento de jovens e famílias de baixa renda, e manipulação de resultados. </p>
+                            <p class="journalist">Jornalista - Gabriela Andrade e Amanda Mesquita</p>
+                        </div>
+                </a>
+            </div>
+                  <div class="news-card">
+                <a href="Jornal 2ch/trump.html">
+                    <img src="https://elcomercio.pe/resizer/v2/QSZBDYSFJBFVVMB4GMU7NXRYDE.jpg?auth=47ce6382bd1d988f9a5efa92aadfebc87d50b4c8aa9825dfa8b04ae2e3891747&width=980&height=528&quality=75&smart=true" alt="EUA vs Harvard"> <div class="card-content">
+                            <h4>EUA vs Harvard: a disputa entre o governo Trump e a universidade em torno de estudantes estrangeiros</h4>
+                            <p class="summary"> As consequências da disputa entre o Governo Trump e a Universidade de Harvard      </p>
+                            <p class="journalist">Jornalista - Ana Beatriz Baptista</p>
+                        </div>
+                </a>
+            </div>
+                  <div class="news-card">
+                <a href="Jornal 2ch/versace.html">
+                    <img src="https://www.lexaround.me/wp-content/uploads/2021/11/VERSACE-IL-MARCHIO-E-DI-MODA-AVV-SILVIA-DI-VIRGILIO-LEX-AROUND-ME-MILANO.jpg" alt="Versace"> <div class="card-content">
+                            <h4>Veja as novidades da marca de roupa luxuosa: Versace </h4>
+                            <p class="summary">A marca Versace, que é mundialmente conhecida por sua extravagância e sensualidade, inicia uma nova era em sua jornada, agora marcada pela aquisição do Grupo Prada e de um novo diretor criativo, Dario Vitale.</p>
+                            <p class="journalist">Jornalista - Catarina Vasconcelos</p>
+                        </div>
+                </a>
+            </div>
+                  <div class="news-card">
+                <a href="Jornal 2ch/turismo.html">
+                    <img src="https://cdn.panrotas.com.br/portal-panrotas-statics/media-files-cache/414510/ec630d308a3fd62923acde4ca2f8c28f1910114677311a9e485775k/0,168,2560,1528/1206,720,0.31/0/default.jpg" alt="Turismo"> <div class="card-content">
+                            <h4>Turismo econômico pelo Brasil – Roteiros que valorizam a cultura local </h4>
+                            <p class="summary">O turismo econômico está crescendo cada vez mais no Brasil, oferecendo opções acessíveis para quem quer viajar, conhecer lugares incríveis e ainda ajudar comunidades locais.  </p>
+                            <p class="journalist">Jornalista - Kethlen Ferreira e Maria Fernanda Lira</p>
+                        </div>
+                </a>
+            </div>
+                  <div class="news-card">
+                <a href="Jornal 2ch/musica.html">
+                    <img src="https://s2-cbn.glbimg.com/aNTvRgqPQkDDmCYke52KGdyClX0=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_d975fad146a14bbfad9e763717b09688/internal_photos/bs/2023/I/e/EWNEeoRAKP1SCrRbFyVw/2023-30e-coletiva-sepultura-sp-3796-1-.jpg" alt="Cultura"> <div class="card-content">
+                            <h4>Festival Poesia no Centro: São Paulo Celebra a Força da Palavra com Sucesso e Participação Massiva</h4>
+                            <p class="summary"> A Virada Cultural de São Paulo celebra duas décadas com uma edição histórica em 2025, prometendo shows de grandes nomes da música brasileira em diversos palcos pela cidade. </p>
+                            <p class="journalist">Jornalista -  Douglas Ramos e Bernardo Garcia</p>
+                        </div>
+                </a>
+            </div>
+                  <div class="news-card">
+                <a href="Jornal 2ch/luta.html">
+                    <img src="https://media.portalnipponja.com.br/uploads/2023/10/19153449/Apresentacao-dos-recem-graduados-Matias-sensei-de-Argentina-e-Mestre-Ishibashi-com-o-sensei-Flavio-Vicente.jpeg" alt="Esporte"> <div class="card-content">
+                            <h4>Karatê: Mais que Luta, um Estilo de Vida de Foco e Disciplina, Segundo o Sensei Flávio Vicente de Souza</h4>
+                            <p class="summary"> O presidente da escola de karatê Jyureikan Brasil, Flávio Vicente de Souza, revela como as artes marciais transformaram sua vida. </p>
+                            <p class="journalist">Jornalista - Miguel Pena</p>
+                        </div>
+                </a>
+            </div>
+                  <div class="news-card">
+                <a href="Jornal 2ch/inss.html">
+                    <img src="https://media.gazetadopovo.com.br/2025/04/28121123/inss-descontos-lula-lupi-scaled.jpg.webp" alt="INSS"> <div class="card-content">
+                            <h4>A instituição que deveria nos proteger, torna-se nosso  maior inimigo</h4>
+                            <p class="summary">A desinformação, corrupção e má gestão no INSS afetam diretamente a vida de trabalhadores e idosos, que se tornam vítimas de fraudes e da burocracia. </p>
+                            <p class="journalist">Jornalista - Ana Clara Estrela</p>
+                        </div>
+                </a>
+            </div>
+                  <div class="news-card">
+                <a href="Jornal 2ch/ia.html">
+                    <img src="https://barataverso.com.br/wp-content/uploads/2024/10/Entre-o-Real-e-o-Virtual-A-Ilusao-da-Liberdade.png" alt="A mente humana na era da IA"> <div class="card-content">
+                            <h4>IA: Entre o Amor Virtual, a Transformação do Emprego e o Alerta de Aniquilação Globa</h4>
+                            <p class="summary"> A ascensão da inteligência artificial redefine as interações humanas, gerando discussões sobre o impacto no mercado de trabalho e dilemas éticos graves.</p>
+                            <p class="journalist">Jornalista - Pedro Antonio</p>
+                        </div>
+                </a>
+            </div>
+                  <div class="news-card">
+                <a href="Jornal 2ch/gripe.html">
+                    <img src="https://img.odcdn.com.br/wp-content/uploads/2025/05/shutterstock_2153620181-1920x1080.jpg" alt="Gripe aviária no Brasil"> <div class="card-content">
+                            <h4> Doença se espalha em diferentes estados e acende alerta</h4>
+                            <p class="summary">  Em 16 de maio, foi notificado o primeiro caso de gripe aviária em uma granja comercial no Rio Grande do Sul, trazendo um alerta para todo o país e para outros países</p>
+                            <p class="journalist">Jornalista - Julia Salustiano</p>
+                        </div>
+                </a>
+            </div>
+                  <div class="news-card">
+                <a href="Jornal 2ch/gaza.html">
+                    <img src="https://imagens.ebc.com.br/A_J-MGRotlEMqGv7fofRd_LJsPI=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/53369548803_e2909d102e_o.jpg?itok=bJNgwbgt" alt="Gaza"> <div class="card-content">
+                            <h4>Genocidio em Gaza: acontecimentos recentes e pronunciamento do presidente Lula</h4>
+                            <p class="summary">O acúmulo de micro e macro-plásticos cria ilhas no meio do oceano, carregando micro-organismos e trazendo risco nos ecossistemas em sua volta.</p>
+                            <p class="journalist">Jornalista - Sophia Augusta</p>
+                        </div>
+                </a>
+            </div>
+            <div class="news-card">
+                <a href="Jornal 2ch/feminino.html">
+                    <img src="https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/08/47922_A6912230D11E4056-6.jpg" alt="Revolução Feminina Sobre Rodas"> <div class="card-content">
+                            <h4>De marginalizadas a medalhistas, jovens skatistas inspiradas por Rayssa Leal desafiam o preconceito e mostram que lugar de mulher também é na pista. </h4>
+                            <p class="summary"> O skate diferente de muitas outras modalidades, só foi inserido como esporte olímpico em 2020, o que, deixa claro, sua visão marginalizada.</p>
+                            <p class="journalist">Jornalista -  Ana Beatriz Santos S. e Alanna Elysa M.</p>
+                        </div>
+                </a>
+            </div>
+            <div class="news-card">
+                <a href="Jornal 2ch/crise.html">
+                    <img src="https://cdn.prod.website-files.com/60ff690cd7b0537edb99a29a/68234b7e1ab83b76a27d0aeb_EUACHINAGRANDE.jpg" alt="EUA vs CHI"> <div class="card-content">
+                            <h4>EUA e China: A Escalada de uma Rivalidade Histórica Global</h4>
+                            <p class="summary">Desde o pós-Segunda Guerra Mundial, a relação entre Estados Unidos e China é marcada por uma complexa dinâmica de tensões e aproximações. </p>
+                            <p class="journalist">Jornalista - Victor Mattos</p>
+                        </div>
+                </a>
+            </div>
+            <div class="news-card">
+                <a href="Jornal 2ch/CONNECTICUT.html">
+                    <img src="https://f.i.uol.com.br/fotografia/2025/03/14/174196509767d44729f272e_1741965097_3x2_lg.jpg" alt="Connecticut"> <div class="card-content">
+                            <h4>Mulher Presa em Connecticut Acusada de Manter Enteado em Cárcere Privado por Duas Décadas</h4>
+                            <p class="summary">Kimberly Sullivan, de 56 anos, foi presa em Waterbury, Connecticut, acusada de sequestrar e abusar de seu enteado por mais de 20 anos.</p>
+                            <p class="journalist">Jornalista - Gabriela Lourenço e Ana Clara Silva</p>
+                        </div>
+                </a>
+            </div>
+             <div class="news-card">
+                <a href="Jornal 2ch/bia.html">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZHNOcnToJse3WHLar0MmQKfRi7lGO4D_Urw&s" alt="Connecticut"> <div class="card-content">
+                            <h4>"Ainda Estou Aqui": Filme Brasileiro Emociona ao Retratar Resistência Durante a Ditadura Militar</h4>
+                            <p class="summary">Inspirado na pungente história real de Rubens e Eunice Paiva, o filme 'Ainda Estou Aqui', de Walter Salles, emerge como um grito por memória e justiça.</p>
+                            <p class="journalist">Jornalista -  Ana Beatriz Santos S. e Alanna Elysa M.</p>
+                        </div>
+                </a>
+          
+    </div>
+</div>
+
+
+       
+
+        
+        </section>
+
+    </main>
+
+    <footer>
+        <nav class="footer-nav">
+            <ul>
+                <li><a href="Jornal 2ch/relateerro.html">Relate um Erro</a></li>
+              
+                <li><a href="https://www.instagram.com/grupo.apolo.dancas.gregas/" target="_blank">Instagram</a></li>
+             
+            </ul>
+        </nav>
+        <p class="copyright">&copy; 2025 Jornal do 2º Ano de CH. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="Jornal 2ch/js index/index.js"></script> 
+</body>
+</html>

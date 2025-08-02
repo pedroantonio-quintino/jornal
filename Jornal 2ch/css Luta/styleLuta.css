@@ -1,0 +1,548 @@
+/* Importação de fontes (já adicionada no HTML) */
+/* font-family: 'Merriweather', serif; para títulos */
+/* font-family: 'Open Sans', sans-serif; para o corpo do texto */
+
+:root {
+    --cor-primaria: #2c3e50; /* Azul escuro quase preto para texto e detalhes */
+    --cor-secundaria: #34495e; /* Tom mais claro de azul escuro para fundos */
+    --cor-destaque: #e74c3c; /* Um vermelho/vinho sutil para destaques */
+    --cor-fundo: #ecf0f1; /* Cinza muito claro, quase branco, para o fundo */
+    --cor-texto: #333; /* Texto padrão */
+    --cor-link: #3498db; /* Azul para links */
+    --cor-link-hover: #2980b9; /* Azul mais escuro no hover */
+    --borda-fina: 1px solid #ccc;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    /* Adicionado para garantir que o overflow horizontal não aconteça desnecessariamente */
+    overflow-x: hidden;
+}
+
+.container { /* Você pode envolver seu <main> ou todo o conteúdo principal em um container */
+    max-width: 1000px; /* Largura máxima do jornal */
+    margin: 20px auto;
+    background-color: #fff;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden; /* Para garantir que o box-shadow funcione bem */
+    /* Padding lateral para evitar que o conteúdo encoste nas bordas em telas muito pequenas */
+    padding: 0 15px; /* Adicionado padding horizontal para pequenas telas, pode ser ajustado */
+    box-sizing: border-box; /* Garante que o padding não aumente a largura total */
+}
+
+/* --- Cabeçalho --- */
+header {
+    background-color: var(--cor-primaria);
+    color: #fff;
+    padding: 20px 40px;
+    text-align: center;
+    border-bottom: 5px solid var(--cor-destaque); /* Linha vermelha de destaque */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box; /* Garante que o padding não aumente a largura total */
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    flex-wrap: wrap; /* Permite que a logo e o título quebrem a linha se não couberem */
+}
+
+header img {
+    height: 60px; /* Tamanho da logo */
+    margin-right: 15px;
+    filter: invert(100%); /* Se sua logo for escura, inverte para branca */
+    flex-shrink: 0; /* Impede que a imagem encolha se houver pouco espaço */
+}
+
+header h1 {
+    font-family: 'Merriweather', serif;
+    font-size: 2.5em;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    /* Ajuste para telas menores */
+    word-break: break-word; /* Permite que palavras longas quebrem */
+    text-align: center;
+    flex-grow: 1; /* Permite que o h1 ocupe o espaço disponível */
+}
+
+.main-nav {
+    width: 100%;
+    margin-top: 15px;
+    border-top: var(--borda-fina);
+    border-bottom: var(--borda-fina);
+    padding: 10px 0;
+    background-color: var(--cor-primaria); /* Cor de fundo da barra de navegação */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    box-sizing: border-box;
+
+    /* --- ADIÇÃO PARA TORNAR O MENU FIXO --- */
+    position: sticky; /* Define o elemento como "sticky" */
+    top: 0;           /* Fixa o elemento no topo da viewport quando a rolagem atingir 0 */
+    z-index: 999;     /* Garante que o menu fique acima de outros elementos ao rolar */
+    /* --- FIM DA ADIÇÃO --- */
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Para quebrar linha em telas menores */
+}
+
+.main-nav li {
+    margin: 0 15px;
+    position: relative; /* Essencial para o posicionamento do submenu */
+    display: inline-block; /* Permite que o dropdown-content seja posicionado */
+}
+
+.main-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 5px 0;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    text-transform: uppercase;
+    font-size: 1.2em; /* Reduzindo um pouco o tamanho padrão para ser mais flexível */
+    display: block; /* Para o padding funcionar corretamente */
+    padding: 10px 15px;
+    border-radius: 4px;
+    white-space: nowrap; /* Evita que o texto dos links quebre em várias linhas */
+}
+
+.main-nav a:hover {
+    color: var(--cor-destaque);
+    border-bottom: 2px solid var(--cor-destaque);
+    background-color: var(--cor-secundaria); /* Cor de fundo mais clara ao passar o mouse */
+}
+
+.header-info {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1em; /* Ajuste para ser mais adaptável */
+    margin-top: 10px;
+    color: rgba(255, 255, 255, 0.7);
+    flex-wrap: wrap; /* Permite quebrar linha em telas muito pequenas */
+    text-align: center; /* Centraliza o texto se quebrar a linha */
+}
+
+.header-info .data,
+.header-info .edicao {
+    flex: 1; /* Distribui o espaço igualmente */
+    min-width: 150px; /* Garante um tamanho mínimo para cada um */
+    margin: 5px 0; /* Adiciona um pequeno espaçamento vertical quando quebra */
+}
+
+
+/* --- Conteúdo Principal (Main) --- */
+main {
+    padding: 30px 40px;
+    display: grid;
+    grid-template-columns: 1fr; /* Padrão de uma coluna, pode mudar para 2 em telas maiores */
+    gap: 30px;
+    box-sizing: border-box; /* Garante que o padding não aumente a largura total */
+}
+
+.destaque-principal {
+    border-bottom: 2px solid var(--cor-secundaria);
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+}
+
+.titulo-manchete {
+    font-family: 'Merriweather', serif;
+    font-size: 1.8em; /* Ajustado para melhor adaptabilidade */
+    line-height: 1.1;
+    color: var(--cor-primaria);
+    margin-bottom: 10px;
+    text-align: center;
+    word-break: break-word; /* Importante para títulos longos em telas pequenas */
+}
+
+.subtitulo-manchete {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.2em; /* Ajustado para melhor adaptabilidade */
+    color: var(--cor-secundaria);
+    text-align: center;
+    margin-bottom: 20px;
+    font-style: italic;
+    word-break: break-word;
+}
+
+.imagem-destaque {
+    width: 100%;
+    margin: 25px 0;
+    text-align: center;
+}
+
+.imagem-destaque img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.imagem-destaque figcaption {
+    font-size: 0.9em; /* Ajustado para não ser muito grande em mobile */
+    color: #666;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+.corpo-materia p {
+    font-size: 1em; /* Tamanho base mais flexível */
+    margin-bottom: 1.5em;
+    text-align: justify;
+}
+
+.corpo-materia strong {
+    color: var(--cor-primaria);
+}
+
+.outras-noticias {
+    border-top: 2px solid var(--cor-secundaria);
+    padding-top: 30px;
+}
+
+.outras-noticias h3 {
+    font-family: 'Merriweather', serif;
+    font-size: 1.5em; /* Ajustado para mobile */
+    color: var(--cor-primaria);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.noticia-breve {
+    background-color: #f9f9f9;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-left: 5px solid var(--cor-link);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    box-sizing: border-box;
+}
+
+.noticia-breve h4 {
+    font-family: 'Merriweather', serif;
+    font-size: 1.2em; /* Ajustado para mobile */
+    margin-top: 0;
+    margin-bottom: 10px;
+    word-break: break-word;
+}
+
+.noticia-breve h4 a {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.noticia-breve h4 a:hover {
+    color: var(--cor-link);
+}
+
+.noticia-breve p {
+    font-size: 0.9em; /* Ajustado para mobile */
+    color: #555;
+    margin: 0;
+}
+
+/* --- Rodapé --- */
+footer {
+    background-color: var(--cor-primaria);
+    color: #fff;
+    padding: 20px 40px;
+    text-align: center;
+    border-top: 5px solid var(--cor-destaque);
+    box-sizing: border-box;
+}
+
+.footer-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.footer-nav li {
+    margin: 0 10px;
+}
+
+.footer-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 400;
+    transition: color 0.3s ease;
+    font-size: 1em; /* Ajustado para mobile */
+    white-space: nowrap;
+}
+
+.footer-nav a:hover {
+    color: var(--cor-destaque);
+}
+
+.copyright {
+    font-size: 0.7em; /* Levemente reduzido para mobile */
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* --- ADIÇÃO DE CSS PARA O MENU SUSPENSO --- */
+
+/* Esconde o submenu por padrão */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9; /* Fundo claro para o submenu */
+    min-width: 200px; /* Reduzido para melhor encaixe em telas menores */
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 10; /* Garante que o submenu fique acima de outros elementos */
+    border-radius: 4px;
+    top: calc(100% + 5px); /* Posiciona abaixo do link do menu, com um pequeno espaçamento */
+    left: 50%; /* Centraliza o submenu horizontalmente em relação ao seu pai */
+    transform: translateX(-50%); /* Ajuste final para centralização */
+    text-align: left; /* Alinha o texto do submenu à esquerda */
+}
+
+/* Links dentro do submenu */
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    white-space: normal; /* Permite que o texto do submenu quebre em várias linhas */
+    transition: background-color 0.2s ease, color 0.2s ease;
+    font-size: 1em; /* Tamanho da fonte para os itens do submenu */
+}
+
+/* Efeito hover nos links do submenu */
+.dropdown-content a:hover {
+    background-color: #ddd;
+    color: var(--cor-link); /* Muda a cor do texto ao passar o mouse */
+    border-bottom: none; /* Remove a borda inferior que poderia vir do .main-nav a:hover */
+    border-radius: 0; /* Remove arredondamento específico para os itens de submenu */
+}
+
+/* Mostra o submenu quando o mouse está sobre o item da lista (li) */
+.main-nav li:hover .dropdown-content {
+    display: block;
+}
+
+/* --- Responsividade (Media Queries) --- */
+
+/* Ajustes para telas maiores que 768px */
+@media (min-width: 768px) {
+    main {
+        grid-template-columns: 2fr 1fr; /* Coluna principal e sidebar para outras notícias */
+        padding: 30px 40px; /* Restaura o padding original para telas maiores */
+    }
+
+    .destaque-principal {
+        grid-column: 1 / 2; /* Ocupa a primeira coluna */
+        border-right: 1px solid var(--cor-secundaria); /* Linha divisória */
+        padding-right: 30px;
+        border-bottom: none; /* Remove a borda inferior em telas maiores */
+        padding-bottom: 0;
+        margin-bottom: 0;
+    }
+
+    .outras-noticias {
+        grid-column: 2 / 3; /* Ocupa a segunda coluna (sidebar) */
+        border-top: none; /* Remove a borda superior */
+        padding-top: 0;
+        padding-left: 20px;
+    }
+
+    .titulo-manchete {
+        font-size: 2.8em; /* Aumenta o tamanho da fonte para títulos em telas maiores */
+    }
+
+    .subtitulo-manchete {
+        font-size: 1.5em; /* Aumenta o tamanho da fonte em telas maiores */
+    }
+
+    .corpo-materia p {
+        font-size: 1.1em; /* Aumenta o tamanho da fonte do corpo em telas maiores */
+    }
+
+    .outras-noticias h3 {
+        font-size: 1.8em; /* Aumenta o tamanho da fonte em telas maiores */
+    }
+
+    .noticia-breve h4 {
+        font-size: 1.3em; /* Aumenta o tamanho da fonte em telas maiores */
+    }
+
+    .noticia-breve p {
+        font-size: 1em; /* Aumenta o tamanho da fonte em telas maiores */
+    }
+
+    .footer-nav a {
+        font-size: 1.1em; /* Aumenta o tamanho da fonte em telas maiores */
+    }
+    
+    .header-info {
+        font-size: 1.1em; /* Restaura o tamanho da fonte original para telas maiores */
+    }
+
+     header h1 {
+        font-size: 2.5em; /* Restaura o tamanho da fonte original para telas maiores */
+    }
+
+     .main-nav a {
+        font-size: 1.8em; /* Restaura o tamanho da fonte original para telas maiores */
+    }
+
+    .imagem-destaque figcaption {
+        font-size: 1.9em; /* Restaura o tamanho da fonte original para telas maiores */
+    }
+}
+
+/* Ajustes para telas menores que 768px (geralmente tablets em modo retrato e celulares) */
+@media (max-width: 767px) {
+    header, footer {
+        padding: 15px 20px;
+    }
+
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    .logo-container {
+        flex-direction: column; /* Empilha a logo e o título em telas menores */
+        margin-bottom: 10px;
+    }
+
+    header img {
+        margin-right: 0;
+        margin-bottom: 10px; /* Adiciona espaço entre a logo e o título */
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main-nav li {
+        margin: 5px 0;
+        width: 100%; /* Faz com que os itens ocupem a largura total em telas menores */
+        text-align: center; /* Centraliza o texto do botão */
+    }
+
+    .main-nav a {
+        width: calc(100% - 30px); /* Ajusta a largura do link para o padding */
+        padding: 8px 15px; /* Ajusta o padding para links do menu principal */
+    }
+
+    .dropdown-content {
+        position: static; /* Muda o posicionamento para 'static' no mobile */
+        width: 100%; /* Ocupa a largura total */
+        transform: translateX(0); /* Remove a translação */
+        box-shadow: none; /* Remove a sombra no submenu para mobile */
+        border-top: 1px solid #eee; /* Adiciona uma borda sutil entre itens */
+        min-width: unset; /* Remove o min-width */
+    }
+
+    .dropdown-content a {
+        padding: 10px 20px; /* Ajusta o padding dos itens do submenu */
+        font-size: 0.95em; /* Ajusta o tamanho da fonte */
+    }
+
+    main {
+        padding: 20px 20px;
+    }
+    
+    /* Reajuste para evitar que os tamanhos de fonte fiquem muito pequenos ou muito grandes em certos pontos */
+    .titulo-manchete {
+        font-size: 1.5em; /* Menor em telas menores */
+    }
+
+    .subtitulo-manchete {
+        font-size: 1em;
+    }
+
+    .corpo-materia p {
+        font-size: 0.95em; /* Levemente menor para economizar espaço */
+    }
+
+    .outras-noticias h3 {
+        font-size: 1.3em;
+    }
+
+    .noticia-breve h4 {
+        font-size: 1.1em;
+    }
+
+    .noticia-breve p {
+        font-size: 0.85em;
+    }
+
+    .footer-nav a {
+        font-size: 0.9em;
+    }
+
+    .header-info {
+        flex-direction: column; /* Empilha as informações do cabeçalho */
+        font-size: 0.9em; /* Reduz o tamanho da fonte */
+    }
+
+    .header-info .data,
+    .header-info .edicao {
+        min-width: unset; /* Remove o min-width para maior flexibilidade */
+    }
+}
+
+/* Para telas muito pequenas, como alguns celulares antigos ou modos de visualização */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.5em; /* Ainda menor em telas muito estreitas */
+        letter-spacing: 1px;
+    }
+
+    .main-nav a {
+        font-size: 1.1em; /* Ajuste para o menu de navegação */
+        padding: 8px 10px;
+    }
+
+    .titulo-manchete {
+        font-size: 1.3em;
+    }
+
+    .subtitulo-manchete {
+        font-size: 0.9em;
+    }
+
+    .corpo-materia p {
+        font-size: 0.9em;
+    }
+
+    .noticia-breve h4 {
+        font-size: 1em;
+    }
+
+    .noticia-breve p {
+        font-size: 0.8em;
+    }
+    
+    /* Reduzindo o padding geral em telas muito pequenas */
+    header, footer, main {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .container {
+        padding: 0 10px;
+    }
+}
